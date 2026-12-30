@@ -1,0 +1,12 @@
+{
+  "name": "support-agent-launch",
+  "tier": "anthropic-tier1",
+  "tasks_per_min": 12,
+  "turns_per_task": 8,
+  "base_system_tokens": 1500,
+  "tokens_added_per_turn": 1200,
+  "output_tokens_per_turn": 220,
+  "burst_multiplier": 2.5,
+  "retry_rate": 0.2,
+  "cache_hit_rate": 0.1
+}
